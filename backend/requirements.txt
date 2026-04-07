@@ -1,0 +1,10 @@
+fastapi
+# WebSocket 需要 websockets；使用 [standard] 可一并装上 watchfiles 等，开发体验更好
+uvicorn[standard]
+websockets>=12.0
+pydantic
+pydantic-settings
+openai
+python-dotenv
+pytest
+httpx

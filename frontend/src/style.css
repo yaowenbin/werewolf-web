@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-paper text-ink antialiased overflow-x-hidden font-sans;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-ink/15 rounded-full hover:bg-ink/25 transition-colors;
+}
+
+/* 深色对局区内滚动条（GameRoom 战报等） */
+.scroll-on-felt::-webkit-scrollbar {
+  width: 6px;
+}
+.scroll-on-felt::-webkit-scrollbar-thumb {
+  @apply rounded-full bg-cream/20 hover:bg-cream/30 transition-colors;
+}
